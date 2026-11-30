@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14161c"/><stop offset="1" stop-color="#22180f"/></linearGradient></defs>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<text xml:space="preserve" x="48" y="62" font-family="Noto Sans CJK KR" font-size="26" fill="#f5f0e6" font-weight="bold">Firebase 에뮬레이터  GET :5001/backends  ·  다른 출처 Origin을 붙여 보면</text>
+<text xml:space="preserve" x="48" y="96" font-family="Noto Sans CJK KR" font-size="18" fill="#c9b79c" font-weight="normal">같은 함수 프로젝트, 같은 curl.  CLI 버전만 15.36.0 → 15.37.0</text>
+<rect x="40" y="130" width="580" height="400" rx="14" fill="#0d1117" stroke="#ff9e7a" stroke-width="2"/>
+<circle cx="64" cy="154" r="6" fill="#ff5f56"/><circle cx="84" cy="154" r="6" fill="#ffbd2e"/><circle cx="104" cy="154" r="6" fill="#27c93f"/>
+<text xml:space="preserve" x="130" y="160" font-family="Noto Sans Mono CJK KR" font-size="18" fill="#ff9e7a" font-weight="bold">firebase-tools 15.36.0</text>
+<text xml:space="preserve" x="62" y="205" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#8b949e" font-weight="normal">$ curl -i -H 'Origin: https://evil.example.com' \</text>
+<text xml:space="preserve" x="62" y="237" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#8b949e" font-weight="normal">    http://127.0.0.1:5001/backends</text>
+<text xml:space="preserve" x="62" y="269" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#ff7b72" font-weight="normal">HTTP/1.1 200 OK</text>
+<text xml:space="preserve" x="62" y="301" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#ff7b72" font-weight="normal">Access-Control-Allow-Origin:</text>
+<text xml:space="preserve" x="62" y="333" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#ff7b72" font-weight="normal">    https://evil.example.com</text>
+<text xml:space="preserve" x="62" y="365" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#c9d1d9" font-weight="normal">{"backends":[{"directory":</text>
+<text xml:space="preserve" x="62" y="397" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#c9d1d9" font-weight="normal">  "/workspace/fb-cors/proj/functions",</text>
+<text xml:space="preserve" x="62" y="429" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#c9d1d9" font-weight="normal">  ... "secretEnvironmentVariables":</text>
+<text xml:space="preserve" x="62" y="461" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#c9d1d9" font-weight="normal">  [{"key":"STRIPE_SECRET_KEY", ...</text>
+<rect x="660" y="130" width="580" height="400" rx="14" fill="#0d1117" stroke="#7ee7a8" stroke-width="2"/>
+<circle cx="684" cy="154" r="6" fill="#ff5f56"/><circle cx="704" cy="154" r="6" fill="#ffbd2e"/><circle cx="724" cy="154" r="6" fill="#27c93f"/>
+<text xml:space="preserve" x="750" y="160" font-family="Noto Sans Mono CJK KR" font-size="18" fill="#7ee7a8" font-weight="bold">firebase-tools 15.37.0</text>
+<text xml:space="preserve" x="682" y="205" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#8b949e" font-weight="normal">$ curl -i -H 'Origin: https://evil.example.com' \</text>
+<text xml:space="preserve" x="682" y="237" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#8b949e" font-weight="normal">    http://127.0.0.1:5001/backends</text>
+<text xml:space="preserve" x="682" y="269" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#7ee7a8" font-weight="normal">HTTP/1.1 403 Forbidden</text>
+<text xml:space="preserve" x="682" y="301" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#8b949e" font-weight="normal">(Access-Control-Allow-Origin 없음)</text>
+<text xml:space="preserve" x="682" y="333" font-family="Noto Sans Mono CJK KR" font-size="15" fill="" font-weight="normal"></text>
+<text xml:space="preserve" x="682" y="365" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#c9d1d9" font-weight="normal">{"message":"/backends cannot be</text>
+<text xml:space="preserve" x="682" y="397" font-family="Noto Sans Mono CJK KR" font-size="15" fill="#c9d1d9" font-weight="normal">  accessed by external callers."}</text>
+<rect x="40" y="556" width="1200" height="136" rx="14" fill="#0b0f14" stroke="#30363d" stroke-width="2"/>
+<text xml:space="preserve" x="60" y="590" font-family="Noto Sans CJK KR" font-size="18" fill="#f2cc60" font-weight="bold">15.37.0에서 Origin별로 다시 찔러 본 결과</text>
+<text xml:space="preserve" x="60" y="624" font-family="Noto Sans CJK KR" font-size="15" fill="#c9d1d9" font-weight="normal">Origin 없음 (curl, 같은 PC나 LAN)</text>
+<text xml:space="preserve" x="700" y="624" font-family="Noto Sans Mono CJK KR" font-size="16" fill="#ff9e7a" font-weight="bold">200</text>
+<text xml:space="preserve" x="60" y="650" font-family="Noto Sans CJK KR" font-size="15" fill="#c9d1d9" font-weight="normal">http://localhost:4000  (켜진 Emulator UI 포트)</text>
+<text xml:space="preserve" x="700" y="650" font-family="Noto Sans Mono CJK KR" font-size="16" fill="#7ee7a8" font-weight="bold">200</text>
+<text xml:space="preserve" x="60" y="676" font-family="Noto Sans CJK KR" font-size="15" fill="#c9d1d9" font-weight="normal">UI 포트를 4100으로 바꾼 뒤 localhost:4000</text>
+<text xml:space="preserve" x="700" y="676" font-family="Noto Sans Mono CJK KR" font-size="16" fill="#7ee7a8" font-weight="bold">403</text>
+</svg>
