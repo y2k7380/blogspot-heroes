@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#3b6fb6"/></marker></defs>
+<rect width="1600" height="900" fill="#f1efe9"/>
+<rect width="1600" height="10" fill="#3b6fb6"/>
+<text xml:space="preserve" x="60" y="88" font-family="Gothic A1" font-size="38" fill="#1d2330" font-weight="bold">google-genai 3.6.1 → 3.7.0  ·  automatic function calling</text>
+<text xml:space="preserve" x="60" y="134" font-family="Gothic A1" font-size="24" fill="#5a6070" font-weight="normal">같은 함수 두 번 병렬 호출: functionResponse에 call id가 붙는지 로컬 스텁 서버로 확인</text>
+<rect x="60" y="180" width="700" height="600" rx="18" fill="#1e2128"/>
+<circle cx="92" cy="210" r="8" fill="#ff5f56"/>
+<circle cx="116" cy="210" r="8" fill="#ffbd2e"/>
+<circle cx="140" cy="210" r="8" fill="#27c93f"/>
+<text xml:space="preserve" x="180" y="217" font-family="Geist Mono" font-size="18" fill="#8b93a3" font-weight="normal">venv v361 · google-genai 3.6.1</text>
+<text xml:space="preserve" x="92" y="270" font-family="Geist Mono" font-size="19" fill="#8b93a3" font-weight="normal">model →</text>
+<text xml:space="preserve" x="92" y="306" font-family="Geist Mono" font-size="19" fill="#a9c7f2" font-weight="normal">functionCall id="call_a" get_stock(A-100)</text>
+<text xml:space="preserve" x="92" y="340" font-family="Geist Mono" font-size="19" fill="#a9c7f2" font-weight="normal">functionCall id="call_b" get_stock(B-200)</text>
+<text xml:space="preserve" x="92" y="410" font-family="Geist Mono" font-size="19" fill="#8b93a3" font-weight="normal">SDK → 2nd request</text>
+<text xml:space="preserve" x="92" y="446" font-family="Geist Mono" font-size="19" fill="#ff8a7a" font-weight="normal">functionResponse (no id field)</text>
+<text xml:space="preserve" x="116" y="480" font-family="Geist Mono" font-size="18" fill="#d6d9df" font-weight="normal">name=get_stock  result={sku:A-100, count:12}</text>
+<text xml:space="preserve" x="92" y="542" font-family="Geist Mono" font-size="19" fill="#ff8a7a" font-weight="normal">functionResponse (no id field)</text>
+<text xml:space="preserve" x="116" y="576" font-family="Geist Mono" font-size="18" fill="#d6d9df" font-weight="normal">name=get_stock  result={sku:B-200, count:0}</text>
+<text xml:space="preserve" x="92" y="720" font-family="Gothic A1" font-size="20" fill="#ff8a7a" font-weight="bold">이름만 같은 응답 두 개 → 어느 호출 몫인지 id로 못 짝지음</text>
+<rect x="840" y="180" width="700" height="600" rx="18" fill="#1e2128"/>
+<circle cx="872" cy="210" r="8" fill="#ff5f56"/>
+<circle cx="896" cy="210" r="8" fill="#ffbd2e"/>
+<circle cx="920" cy="210" r="8" fill="#27c93f"/>
+<text xml:space="preserve" x="960" y="217" font-family="Geist Mono" font-size="18" fill="#8b93a3" font-weight="normal">venv v370 · google-genai 3.7.0</text>
+<text xml:space="preserve" x="872" y="270" font-family="Geist Mono" font-size="19" fill="#8b93a3" font-weight="normal">model →</text>
+<text xml:space="preserve" x="872" y="306" font-family="Geist Mono" font-size="19" fill="#a9c7f2" font-weight="normal">functionCall id="call_a" get_stock(A-100)</text>
+<text xml:space="preserve" x="872" y="340" font-family="Geist Mono" font-size="19" fill="#a9c7f2" font-weight="normal">functionCall id="call_b" get_stock(B-200)</text>
+<text xml:space="preserve" x="872" y="410" font-family="Geist Mono" font-size="19" fill="#8b93a3" font-weight="normal">SDK → 2nd request</text>
+<text xml:space="preserve" x="872" y="446" font-family="Geist Mono" font-size="19" fill="#a3d9a5" font-weight="normal">functionResponse id="call_a"</text>
+<text xml:space="preserve" x="896" y="480" font-family="Geist Mono" font-size="18" fill="#d6d9df" font-weight="normal">name=get_stock  result={sku:A-100, count:12}</text>
+<text xml:space="preserve" x="872" y="542" font-family="Geist Mono" font-size="19" fill="#a3d9a5" font-weight="normal">functionResponse id="call_b"</text>
+<text xml:space="preserve" x="896" y="576" font-family="Geist Mono" font-size="18" fill="#d6d9df" font-weight="normal">name=get_stock  result={sku:B-200, count:0}</text>
+<text xml:space="preserve" x="872" y="720" font-family="Gothic A1" font-size="20" fill="#a3d9a5" font-weight="bold">call_a ↔ call_a, call_b ↔ call_b 로 짝이 맞음</text>
+<path d="M772 480 L828 480" stroke="#3b6fb6" stroke-width="6" marker-end="url(#a)"/>
+<text xml:space="preserve" x="60" y="836" font-family="Gothic A1" font-size="21" fill="#5a6070" font-weight="normal">CPU 박스 · API 키 없음 · 127.0.0.1 스텁이 응답 · 실제 Gemini 호출 아님</text>
+</svg>
