@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#f1efe9"/><rect width="1600" height="10" fill="#3b6fb6"/>
+<text xml:space="preserve" x="60" y="88" font-family="Gothic A1, Noto Sans KR, sans-serif" font-size="38" fill="#1d2330" font-weight="bold">google-adk 2.15.1 → 2.16.0  ·  remote sandbox read_file / write_file</text>
+<text xml:space="preserve" x="60" y="134" font-family="Gothic A1, Noto Sans KR, sans-serif" font-size="24" fill="#5a6070" font-weight="normal">모델이 준 ../ 경로가 샌드박스 SDK까지 내려가는지, 가짜 E2B 샌드박스로 확인</text>
+<rect x="60" y="180" width="720" height="560" rx="18" fill="#1e2128"/>
+<circle cx="92" cy="210" r="8" fill="#ff5f56"/>
+<circle cx="116" cy="210" r="8" fill="#ffbd2e"/>
+<circle cx="140" cy="210" r="8" fill="#27c93f"/>
+<text xml:space="preserve" x="180" y="217" font-family="Geist Mono, D2Coding, monospace" font-size="18" fill="#8b93a3" font-weight="normal">venv v2151 · google-adk 2.15.1</text>
+<text xml:space="preserve" x="92" y="275" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8b93a3" font-weight="normal">read_file('../../etc/passwd')</text>
+<text xml:space="preserve" x="92" y="315" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#ff8a7a" font-weight="normal">→ SDK got '/home/user/../../etc/passwd'</text>
+<text xml:space="preserve" x="92" y="395" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8b93a3" font-weight="normal">read_file('//home/user/../../root/.ssh/id_rsa')</text>
+<text xml:space="preserve" x="92" y="435" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#ff8a7a" font-weight="normal">→ SDK got '//home/user/../../root/...'</text>
+<text xml:space="preserve" x="92" y="515" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8b93a3" font-weight="normal">EditFileTool path='../../etc/hosts'</text>
+<text xml:space="preserve" x="92" y="555" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#ff8a7a" font-weight="normal">→ {'status': 'ok'}  read + write 호출됨</text>
+<text xml:space="preserve" x="92" y="635" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8b93a3" font-weight="normal">read_file('/etc/passwd')</text>
+<text xml:space="preserve" x="92" y="675" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#e8c27a" font-weight="normal">→ SDK got '/etc/passwd'</text>
+<rect x="820" y="180" width="720" height="560" rx="18" fill="#1e2128"/>
+<circle cx="852" cy="210" r="8" fill="#ff5f56"/>
+<circle cx="876" cy="210" r="8" fill="#ffbd2e"/>
+<circle cx="900" cy="210" r="8" fill="#27c93f"/>
+<text xml:space="preserve" x="940" y="217" font-family="Geist Mono, D2Coding, monospace" font-size="18" fill="#8b93a3" font-weight="normal">venv v2160 · google-adk 2.16.0</text>
+<text xml:space="preserve" x="852" y="275" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8b93a3" font-weight="normal">read_file('../../etc/passwd')</text>
+<text xml:space="preserve" x="852" y="315" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8fd18f" font-weight="normal">→ ValueError: Path escapes working</text>
+<text xml:space="preserve" x="852" y="355" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8fd18f" font-weight="normal">   directory  (sandbox calls: [])</text>
+<text xml:space="preserve" x="852" y="395" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8b93a3" font-weight="normal">read_file('//home/user/../../root/.ssh/id_rsa')</text>
+<text xml:space="preserve" x="852" y="435" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8fd18f" font-weight="normal">→ ValueError  (sandbox calls: [])</text>
+<text xml:space="preserve" x="852" y="515" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8b93a3" font-weight="normal">EditFileTool path='../../etc/hosts'</text>
+<text xml:space="preserve" x="852" y="555" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8fd18f" font-weight="normal">→ {'status': 'error', ...}  SDK calls: []</text>
+<text xml:space="preserve" x="852" y="635" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#8b93a3" font-weight="normal">read_file('/etc/passwd')</text>
+<text xml:space="preserve" x="852" y="675" font-family="Geist Mono, D2Coding, monospace" font-size="19" fill="#e8c27a" font-weight="normal">→ SDK got '/etc/passwd'  (여전히 통과)</text>
+<text xml:space="preserve" x="60" y="800" font-family="Gothic A1, Noto Sans KR, sans-serif" font-size="24" fill="#1d2330" font-weight="bold">바깥 절대 경로는 계약상 그대로 통과 · 심볼릭 링크는 해석하지 않음 (lexical only)</text>
+<text xml:space="preserve" x="60" y="845" font-family="Gothic A1, Noto Sans KR, sans-serif" font-size="20" fill="#5a6070" font-weight="normal">실제 E2B/Daytona 샌드박스·API 키 없이 박스에서 돌린 결과 · 2026-12-07 KST</text>
+</svg>
