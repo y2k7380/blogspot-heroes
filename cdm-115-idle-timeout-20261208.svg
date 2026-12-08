@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0f1720"/>
+  <text x="80" y="110" font-family="Noto Sans KR, sans-serif" font-size="46" font-weight="700" fill="#e8eef5">chrome-devtools-mcp 1.15 --idleTimeout=5s</text>
+  <text x="80" y="165" font-family="Noto Sans KR, sans-serif" font-size="30" fill="#8fa3b8">도구 호출이 끊기면 띄운 크롬을 닫고, 다음 호출에 다시 띄운다</text>
+  <rect x="80" y="210" width="900" height="600" rx="18" fill="#141e2a" stroke="#2b3a4c" stroke-width="2"/>
+  <circle cx="115" cy="240" r="9" fill="#ff5f56"/><circle cx="145" cy="240" r="9" fill="#ffbd2e"/><circle cx="175" cy="240" r="9" fill="#27c93f"/>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="25">
+    <text x="110" y="305" fill="#7ee787">$ node idle_test.mjs 1.15.0 5s 12</text>
+    <text x="110" y="355" fill="#c9d1d9">  2.2s new_page -> 2: data:text/html [selected]</text>
+    <text x="110" y="400" fill="#f2cc60">  2.3s chrome procs=11  rssMB=1098</text>
+    <text x="110" y="445" fill="#f2cc60">  5.3s idle wait procs=11 rssMB=1101</text>
+    <text x="110" y="490" fill="#ff7b72">  8.3s idle wait procs=0  (chrome closed)</text>
+    <text x="110" y="535" fill="#ff7b72"> 11.3s idle wait procs=0</text>
+    <text x="110" y="580" fill="#c9d1d9"> 14.8s list_pages -> Note: the browser was</text>
+    <text x="110" y="620" fill="#c9d1d9">        restarted ... Page ids have changed.</text>
+    <text x="110" y="665" fill="#f2cc60"> 14.8s chrome procs=12 rssMB=1173</text>
+    <text x="110" y="730" fill="#8fa3b8"># 1.14.0: "Unknown arguments: --idleTimeout"</text>
+    <text x="110" y="770" fill="#8fa3b8">#          procs=10 stays for the whole wait</text>
+  </g>
+  <g font-family="Noto Sans KR, sans-serif">
+    <text x="1040" y="260" font-size="28" font-weight="700" fill="#e8eef5">크롬 프로세스 수</text>
+    <line x1="1040" y1="760" x2="1520" y2="760" stroke="#2b3a4c" stroke-width="2"/>
+    <rect x="1060" y="485" width="70" height="275" fill="#f2cc60"/>
+    <rect x="1150" y="485" width="70" height="275" fill="#f2cc60"/>
+    <rect x="1240" y="755" width="70" height="5" fill="#ff7b72"/>
+    <rect x="1330" y="755" width="70" height="5" fill="#ff7b72"/>
+    <rect x="1420" y="460" width="70" height="300" fill="#7ee787"/>
+    <text x="1072" y="470" font-size="24" fill="#e8eef5">11</text>
+    <text x="1162" y="470" font-size="24" fill="#e8eef5">11</text>
+    <text x="1262" y="740" font-size="24" fill="#e8eef5">0</text>
+    <text x="1352" y="740" font-size="24" fill="#e8eef5">0</text>
+    <text x="1432" y="445" font-size="24" fill="#e8eef5">12</text>
+    <text x="1062" y="800" font-size="22" fill="#8fa3b8">2s</text><text x="1152" y="800" font-size="22" fill="#8fa3b8">5s</text>
+    <text x="1242" y="800" font-size="22" fill="#8fa3b8">8s</text><text x="1332" y="800" font-size="22" fill="#8fa3b8">11s</text>
+    <text x="1418" y="800" font-size="22" fill="#8fa3b8">재호출</text>
+    <text x="1040" y="320" font-size="22" fill="#8fa3b8">MCP 서버(node)는 계속 살아 있음</text>
+    <text x="1040" y="355" font-size="22" fill="#8fa3b8">CLI 데몬은 5초 더 기다린 뒤 종료</text>
+  </g>
+</svg>
