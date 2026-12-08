@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0f1720"/>
+  <text x="80" y="110" font-family="Noto Sans KR, sans-serif" font-size="46" font-weight="700" fill="#e8eef5">ai-edge-quantizer 0.10.1 → litert-quantizer 0.12.0</text>
+  <text x="80" y="165" font-family="Noto Sans KR, sans-serif" font-size="30" fill="#8fa3b8">이름만 바뀐 줄 알았는데, 같은 코드가 다르게 끝났다</text>
+  <rect x="80" y="210" width="900" height="600" rx="18" fill="#141e2a" stroke="#2b3a4c" stroke-width="2"/>
+  <circle cx="115" cy="240" r="9" fill="#ff5f56"/><circle cx="145" cy="240" r="9" fill="#ffbd2e"/><circle cx="175" cy="240" r="9" fill="#27c93f"/>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="24">
+    <text x="110" y="300" fill="#7ee787">$ python calib_test.py ai_edge_quantizer</text>
+    <text x="110" y="340" fill="#c9d1d9">[list]      calibrate ok: 4 tensors</text>
+    <text x="110" y="380" fill="#ff7b72">[generator] calibrate ok: 0 tensors</text>
+    <text x="110" y="420" fill="#ff7b72">[generator] RuntimeError: Model quantization</text>
+    <text x="110" y="455" fill="#ff7b72">            statistics values (QSVs) are required</text>
+    <text x="110" y="515" fill="#7ee787">$ python calib_test.py litert_quantizer</text>
+    <text x="110" y="555" fill="#c9d1d9">[generator] calibrate ok: 4 tensors</text>
+    <text x="110" y="595" fill="#c9d1d9">[generator] quantize ok: 39,416 bytes</text>
+    <text x="110" y="655" fill="#7ee787">$ python levels.py  # OCTAV int2_in_int4</text>
+    <text x="110" y="695" fill="#f2cc60">0.10.1: distinct=15  (option ignored)</text>
+    <text x="110" y="735" fill="#f2cc60">0.12.0: distinct=4   values=[-3,-1,1,3]</text>
+  </g>
+  <g font-family="Noto Sans KR, sans-serif">
+    <text x="1040" y="260" font-size="28" font-weight="700" fill="#e8eef5">validate() 최대 메모리 (MB)</text>
+    <text x="1040" y="300" font-size="22" fill="#8fa3b8">272MB float 모델, 경로로 넘김, CPU</text>
+    <line x1="1040" y1="760" x2="1520" y2="760" stroke="#2b3a4c" stroke-width="2"/>
+    <rect x="1070" y="397" width="80" height="363" fill="#ff7b72"/>
+    <rect x="1170" y="521" width="80" height="239" fill="#7ee787"/>
+    <rect x="1310" y="430" width="80" height="330" fill="#ff7b72"/>
+    <rect x="1410" y="562" width="80" height="198" fill="#7ee787"/>
+    <text x="1078" y="385" font-size="24" fill="#e8eef5">1452</text>
+    <text x="1186" y="509" font-size="24" fill="#e8eef5">958</text>
+    <text x="1318" y="418" font-size="24" fill="#e8eef5">1319</text>
+    <text x="1426" y="550" font-size="24" fill="#e8eef5">792</text>
+    <text x="1080" y="800" font-size="22" fill="#8fa3b8">int4 가중치</text>
+    <text x="1320" y="800" font-size="22" fill="#8fa3b8">int8 동적</text>
+    <rect x="1040" y="830" width="22" height="22" fill="#ff7b72"/><text x="1072" y="850" font-size="22" fill="#8fa3b8">0.10.1</text>
+    <rect x="1180" y="830" width="22" height="22" fill="#7ee787"/><text x="1212" y="850" font-size="22" fill="#8fa3b8">0.12.0</text>
+  </g>
+</svg>
