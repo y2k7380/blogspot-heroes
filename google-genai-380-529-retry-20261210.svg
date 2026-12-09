@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#0f172a"/>
+<text x="80" y="120" font-family="sans-serif" font-size="52" font-weight="700" fill="#f8fafc">google-genai 3.8.0 · HTTP 529 재시도</text>
+<text x="80" y="175" font-family="sans-serif" font-size="30" fill="#94a3b8">로컬 가짜 서버가 529를 두 번 주고 세 번째에 200을 줄 때 서버에 도착한 요청 수</text>
+<rect x="80" y="230" width="690" height="520" rx="20" fill="#1e293b" stroke="#475569" stroke-width="3"/>
+<rect x="830" y="230" width="690" height="520" rx="20" fill="#1e293b" stroke="#22c55e" stroke-width="3"/>
+<text x="120" y="300" font-family="monospace" font-size="38" fill="#fca5a5">genai 3.7.0</text>
+<text x="870" y="300" font-family="monospace" font-size="38" fill="#86efac">genai 3.8.0</text>
+<text x="120" y="440" font-family="monospace" font-size="150" font-weight="700" fill="#f87171">1</text>
+<text x="870" y="440" font-family="monospace" font-size="150" font-weight="700" fill="#4ade80">3</text>
+<text x="120" y="500" font-family="sans-serif" font-size="30" fill="#cbd5e1">requests</text>
+<text x="870" y="500" font-family="sans-serif" font-size="30" fill="#cbd5e1">requests</text>
+<text x="120" y="580" font-family="monospace" font-size="28" fill="#e2e8f0">ServerError code=529</text>
+<text x="870" y="580" font-family="monospace" font-size="28" fill="#e2e8f0">OK  time=0.61s</text>
+<text x="120" y="640" font-family="monospace" font-size="26" fill="#94a3b8">retry_options 기본, 529 ×2</text>
+<text x="870" y="640" font-family="monospace" font-size="26" fill="#94a3b8">retry_options 기본, 529 ×2</text>
+<text x="120" y="710" font-family="monospace" font-size="26" fill="#fca5a5">429·503은 재시도, 529만 제외</text>
+<text x="870" y="710" font-family="monospace" font-size="26" fill="#86efac">_RETRY_HTTP_STATUS_CODES += 529</text>
+<rect x="80" y="780" width="1440" height="80" rx="14" fill="#7c2d12"/>
+<text x="110" y="832" font-family="sans-serif" font-size="32" fill="#ffedd5">retry_options 없이 부르면 3.8.0도 529·503·429 모두 요청 1번, 재시도 없음</text>
+</svg>
