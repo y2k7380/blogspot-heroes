@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#10151c"/>
+  <text x="80" y="105" font-family="Noto Sans KR, sans-serif" font-size="50" font-weight="700" fill="#eef2f6">로컬 추론 엔진 8종, 전문가를 어디에 둘까</text>
+  <text x="80" y="160" font-family="Noto Sans KR, sans-serif" font-size="28" fill="#93a4b6">300B~750B MoE는 다 안 올라간다. 자주 쓰는 전문가만 위로 올린다</text>
+  <g font-family="Noto Sans KR, sans-serif">
+    <rect x="80" y="215" width="860" height="150" rx="16" fill="#1d3a2f" stroke="#3fb27f" stroke-width="2"/>
+    <text x="110" y="265" font-size="32" font-weight="700" fill="#9ff0c8">VRAM · 그래픽카드</text>
+    <text x="110" y="310" font-size="24" fill="#cfe9dc">어텐션 · 라우터 · 공유 전문가 · KV 캐시 · 가장 뜨거운 전문가</text>
+    <text x="110" y="345" font-size="22" fill="#7fbfa1">토큰마다 쓰는 것</text>
+    <rect x="80" y="390" width="860" height="150" rx="16" fill="#2c2a1b" stroke="#d6b13c" stroke-width="2"/>
+    <text x="110" y="440" font-size="32" font-weight="700" fill="#f3dc8a">RAM · 시스템 메모리</text>
+    <text x="110" y="485" font-size="24" fill="#ece0b8">다음으로 자주 불리는 전문가 · CPU가 그 자리에서 계산</text>
+    <text x="110" y="520" font-size="22" fill="#b8a46a">가끔 쓰는 것</text>
+    <rect x="80" y="565" width="860" height="150" rx="16" fill="#2b1f2a" stroke="#c46aa8" stroke-width="2"/>
+    <text x="110" y="615" font-size="32" font-weight="700" fill="#f2b3dd">NVMe SSD</text>
+    <text x="110" y="660" font-size="24" fill="#e6c9dc">나머지 전문가 · 불릴 때 읽어 오기 · KV 캐시 저장</text>
+    <text x="110" y="695" font-size="22" fill="#b07b9f">거의 안 쓰는 것</text>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700">
+    <rect x="1000" y="215" width="250" height="70" rx="12" fill="#18212c" stroke="#5b7a99"/><text x="1125" y="260" text-anchor="middle" fill="#dbe7f3">Strata</text>
+    <rect x="1270" y="215" width="250" height="70" rx="12" fill="#18212c" stroke="#5b7a99"/><text x="1395" y="260" text-anchor="middle" fill="#dbe7f3">colibri</text>
+    <rect x="1000" y="305" width="250" height="70" rx="12" fill="#18212c" stroke="#5b7a99"/><text x="1125" y="350" text-anchor="middle" fill="#dbe7f3">oMLX</text>
+    <rect x="1270" y="305" width="250" height="70" rx="12" fill="#18212c" stroke="#5b7a99"/><text x="1395" y="350" text-anchor="middle" fill="#dbe7f3">Magnitude</text>
+    <rect x="1000" y="395" width="250" height="70" rx="12" fill="#18212c" stroke="#5b7a99"/><text x="1125" y="440" text-anchor="middle" fill="#dbe7f3">Basalt</text>
+    <rect x="1270" y="395" width="250" height="70" rx="12" fill="#18212c" stroke="#5b7a99"/><text x="1395" y="440" text-anchor="middle" fill="#dbe7f3">Project Maya</text>
+    <rect x="1000" y="515" width="250" height="70" rx="12" fill="#18212c" stroke="#c9a227" stroke-dasharray="8 6"/><text x="1125" y="560" text-anchor="middle" fill="#f1d37a">DwarfStar</text>
+    <rect x="1270" y="515" width="250" height="70" rx="12" fill="#18212c" stroke="#c9a227" stroke-dasharray="8 6"/><text x="1395" y="560" text-anchor="middle" fill="#f1d37a">TensorFold</text>
+  </g>
+  <text x="1260" y="625" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="22" fill="#a89458">점선: 와일드카드</text>
+  <text x="1000" y="700" font-family="Noto Sans KR, sans-serif" font-size="20" fill="#7f8c99">GitHub 저장소 기준 · 2026-12-11 확인</text>
+  <text x="80" y="800" font-family="Noto Sans KR, sans-serif" font-size="26" fill="#93a4b6">Claude Code 같은 코딩 에이전트: 긴 프롬프트 · 반복 프리필 · 동시 요청</text>
+</svg>
