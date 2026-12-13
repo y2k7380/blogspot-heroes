@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Noto Sans KR, Nanum Gothic, sans-serif">
+<rect width="1200" height="630" fill="#0e151d"/>
+<text x="60" y="95" font-size="50" font-weight="700" fill="#f2f6fa">무료 LLM API 12곳, 한도는 문서로 다시 확인</text>
+<text x="60" y="145" font-size="26" fill="#93a8bc">카드 없이 되는 곳, 숨은 조건이 있는 곳, 이미 사라진 곳까지</text>
+<text x="60" y="205" font-size="22" fill="#3fb27f">초록: 처음 받은 7곳 · 파랑: 새로 찾은 5곳</text>
+<rect x="60" y="250" width="265" height="95" rx="14" fill="#16212e" stroke="#3fb27f" stroke-width="2"/>
+  <text x="78" y="290" font-size="27" font-weight="700" fill="#eef4fa">HASA</text>
+  <text x="78" y="323" font-size="19" fill="#9fb4c8">일 2천만 토큰·500→300건</text>
+<rect x="345" y="250" width="265" height="95" rx="14" fill="#16212e" stroke="#3fb27f" stroke-width="2"/>
+  <text x="363" y="290" font-size="27" font-weight="700" fill="#eef4fa">Gemini</text>
+  <text x="363" y="323" font-size="19" fill="#9fb4c8">Flash 계열·키 필요</text>
+<rect x="630" y="250" width="265" height="95" rx="14" fill="#16212e" stroke="#3fb27f" stroke-width="2"/>
+  <text x="648" y="290" font-size="27" font-weight="700" fill="#eef4fa">Groq</text>
+  <text x="648" y="323" font-size="19" fill="#9fb4c8">gpt-oss-120b 일 1,000건</text>
+<rect x="915" y="250" width="265" height="95" rx="14" fill="#16212e" stroke="#3fb27f" stroke-width="2"/>
+  <text x="933" y="290" font-size="27" font-weight="700" fill="#eef4fa">Cloudflare</text>
+  <text x="933" y="323" font-size="19" fill="#9fb4c8">10,000 neurons/일</text>
+<rect x="60" y="365" width="265" height="95" rx="14" fill="#16212e" stroke="#3fb27f" stroke-width="2"/>
+  <text x="78" y="405" font-size="27" font-weight="700" fill="#eef4fa">Cohere</text>
+  <text x="78" y="438" font-size="19" fill="#9fb4c8">트라이얼 월 1,000건</text>
+<rect x="345" y="365" width="265" height="95" rx="14" fill="#16212e" stroke="#3fb27f" stroke-width="2"/>
+  <text x="363" y="405" font-size="27" font-weight="700" fill="#eef4fa">NVIDIA NIM</text>
+  <text x="363" y="438" font-size="19" fill="#9fb4c8">무료 엔드포인트·한도 비공개</text>
+<rect x="630" y="365" width="265" height="95" rx="14" fill="#16212e" stroke="#3fb27f" stroke-width="2"/>
+  <text x="648" y="405" font-size="27" font-weight="700" fill="#eef4fa">OpenRouter</text>
+  <text x="648" y="438" font-size="19" fill="#9fb4c8">:free 일 50건/1,000건</text>
+<rect x="915" y="365" width="265" height="95" rx="14" fill="#16212e" stroke="#5b8fd6" stroke-width="2"/>
+  <text x="933" y="405" font-size="27" font-weight="700" fill="#eef4fa">SambaNova</text>
+  <text x="933" y="438" font-size="19" fill="#9fb4c8">무료 티어 일 20건</text>
+<rect x="60" y="480" width="265" height="95" rx="14" fill="#16212e" stroke="#5b8fd6" stroke-width="2"/>
+  <text x="78" y="520" font-size="27" font-weight="700" fill="#eef4fa">Z.AI</text>
+  <text x="78" y="553" font-size="19" fill="#9fb4c8">GLM-4.7-Flash 무료</text>
+<rect x="345" y="480" width="265" height="95" rx="14" fill="#16212e" stroke="#5b8fd6" stroke-width="2"/>
+  <text x="363" y="520" font-size="27" font-weight="700" fill="#eef4fa">OVHcloud</text>
+  <text x="363" y="553" font-size="19" fill="#9fb4c8">키 없이 분당 2회</text>
+<rect x="630" y="480" width="265" height="95" rx="14" fill="#16212e" stroke="#5b8fd6" stroke-width="2"/>
+  <text x="648" y="520" font-size="27" font-weight="700" fill="#eef4fa">Vercel Gateway</text>
+  <text x="648" y="553" font-size="19" fill="#9fb4c8">월 $5 크레딧</text>
+<rect x="915" y="480" width="265" height="95" rx="14" fill="#16212e" stroke="#5b8fd6" stroke-width="2"/>
+  <text x="933" y="520" font-size="27" font-weight="700" fill="#eef4fa">Scaleway</text>
+  <text x="933" y="553" font-size="19" fill="#9fb4c8">무료 100만 토큰</text>
+
+<text x="60" y="610" font-size="20" fill="#7f93a6">2026-12-13 공식 문서 기준 · 직접 호출한 곳과 문서만 본 곳을 본문에 구분해 적었습니다</text>
+</svg>
