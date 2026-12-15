@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#eef0ec"/>
+<rect width="1600" height="10" fill="#2f7d5b"/>
+<text xml:space="preserve" x="60" y="90" font-family="Gothic A1" font-size="40" fill="#1d2330" font-weight="bold">litert-lm pack  ·  SOURCE_DATE_EPOCH 재현 가능 빌드</text>
+<text xml:space="preserve" x="60" y="138" font-family="Gothic A1" font-size="24" fill="#5a6070" font-weight="normal">EmbeddingGemma 2 (484,622,336 bytes)를 같은 입력으로 두 번 pack 하고 sha256 앞 16자리 비교</text>
+<rect x="60" y="180" width="1480" height="600" rx="18" fill="#1e2128"/>
+<circle cx="92" cy="212" r="8" fill="#ff5f56"/>
+<circle cx="116" cy="212" r="8" fill="#ffbd2e"/>
+<circle cx="140" cy="212" r="8" fill="#27c93f"/>
+<text xml:space="preserve" x="180" y="219" font-family="DejaVu Sans Mono" font-size="18" fill="#8b93a3" font-weight="normal">box: Linux x86_64 CPU · litert-lm 0.19.1 / 0.20.0 / 0.20.1</text>
+<text xml:space="preserve" x="92" y="272" font-family="Gothic A1" font-size="19" fill="#8b93a3" font-weight="normal">버전</text>
+<text xml:space="preserve" x="212" y="272" font-family="Gothic A1" font-size="19" fill="#8b93a3" font-weight="normal">toml 메타데이터</text>
+<text xml:space="preserve" x="520" y="272" font-family="DejaVu Sans Mono" font-size="19" fill="#8b93a3" font-weight="normal">SOURCE_DATE_EPOCH</text>
+<text xml:space="preserve" x="760" y="272" font-family="DejaVu Sans Mono" font-size="19" fill="#8b93a3" font-weight="normal">run1 sha256</text>
+<text xml:space="preserve" x="1040" y="272" font-family="DejaVu Sans Mono" font-size="19" fill="#8b93a3" font-weight="normal">run2 sha256</text>
+<text xml:space="preserve" x="1330" y="272" font-family="Gothic A1" font-size="19" fill="#8b93a3" font-weight="normal">결과</text>
+<text xml:space="preserve" x="92" y="322" font-family="DejaVu Sans Mono" font-size="20" fill="#d6d9df" font-weight="normal">0.19.1</text>
+<text xml:space="preserve" x="212" y="322" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">uuid+timestamp 있음</text>
+<text xml:space="preserve" x="520" y="322" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">설정</text>
+<text xml:space="preserve" x="760" y="322" font-family="DejaVu Sans Mono" font-size="20" fill="#ff8a7a" font-weight="normal">c5a90650cc53f5a4</text>
+<text xml:space="preserve" x="1040" y="322" font-family="DejaVu Sans Mono" font-size="20" fill="#ff8a7a" font-weight="normal">372d8de598f8fadb</text>
+<text xml:space="preserve" x="1330" y="322" font-family="Gothic A1" font-size="22" fill="#ff8a7a" font-weight="bold">다름</text>
+<text xml:space="preserve" x="92" y="384" font-family="DejaVu Sans Mono" font-size="20" fill="#d6d9df" font-weight="normal">0.20.1</text>
+<text xml:space="preserve" x="212" y="384" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">uuid+timestamp 있음</text>
+<text xml:space="preserve" x="520" y="384" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">없음</text>
+<text xml:space="preserve" x="760" y="384" font-family="DejaVu Sans Mono" font-size="20" fill="#ff8a7a" font-weight="normal">ed2ce68eaf3bedbd</text>
+<text xml:space="preserve" x="1040" y="384" font-family="DejaVu Sans Mono" font-size="20" fill="#ff8a7a" font-weight="normal">247caea4979a58fc</text>
+<text xml:space="preserve" x="1330" y="384" font-family="Gothic A1" font-size="22" fill="#ff8a7a" font-weight="bold">다름</text>
+<text xml:space="preserve" x="92" y="446" font-family="DejaVu Sans Mono" font-size="20" fill="#d6d9df" font-weight="normal">0.20.1</text>
+<text xml:space="preserve" x="212" y="446" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">uuid+timestamp 있음</text>
+<text xml:space="preserve" x="520" y="446" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">설정</text>
+<text xml:space="preserve" x="760" y="446" font-family="DejaVu Sans Mono" font-size="20" fill="#a3d9a5" font-weight="normal">4b5e8996439a8baa</text>
+<text xml:space="preserve" x="1040" y="446" font-family="DejaVu Sans Mono" font-size="20" fill="#a3d9a5" font-weight="normal">4b5e8996439a8baa</text>
+<text xml:space="preserve" x="1330" y="446" font-family="Gothic A1" font-size="22" fill="#a3d9a5" font-weight="bold">같음</text>
+<text xml:space="preserve" x="92" y="508" font-family="DejaVu Sans Mono" font-size="20" fill="#d6d9df" font-weight="normal">0.20.1</text>
+<text xml:space="preserve" x="212" y="508" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">둘 다 지움</text>
+<text xml:space="preserve" x="520" y="508" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">설정</text>
+<text xml:space="preserve" x="760" y="508" font-family="DejaVu Sans Mono" font-size="20" fill="#ff8a7a" font-weight="normal">ff39fa0bf2f6cf50</text>
+<text xml:space="preserve" x="1040" y="508" font-family="DejaVu Sans Mono" font-size="20" fill="#ff8a7a" font-weight="normal">7b8660f762865be0</text>
+<text xml:space="preserve" x="1330" y="508" font-family="Gothic A1" font-size="22" fill="#ff8a7a" font-weight="bold">다름</text>
+<text xml:space="preserve" x="92" y="570" font-family="DejaVu Sans Mono" font-size="20" fill="#d6d9df" font-weight="normal">0.20.1</text>
+<text xml:space="preserve" x="212" y="570" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">uuid만 남김</text>
+<text xml:space="preserve" x="520" y="570" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">설정</text>
+<text xml:space="preserve" x="760" y="570" font-family="DejaVu Sans Mono" font-size="20" fill="#a3d9a5" font-weight="normal">63c11001a1566b48</text>
+<text xml:space="preserve" x="1040" y="570" font-family="DejaVu Sans Mono" font-size="20" fill="#a3d9a5" font-weight="normal">63c11001a1566b48</text>
+<text xml:space="preserve" x="1330" y="570" font-family="Gothic A1" font-size="22" fill="#a3d9a5" font-weight="bold">같음</text>
+<text xml:space="preserve" x="92" y="632" font-family="DejaVu Sans Mono" font-size="20" fill="#d6d9df" font-weight="normal">0.20.0</text>
+<text xml:space="preserve" x="212" y="632" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">uuid+timestamp 있음</text>
+<text xml:space="preserve" x="520" y="632" font-family="Gothic A1" font-size="20" fill="#d6d9df" font-weight="normal">설정</text>
+<text xml:space="preserve" x="760" y="632" font-family="DejaVu Sans Mono" font-size="20" fill="#a3d9a5" font-weight="normal">4b5e8996439a8baa</text>
+<text xml:space="preserve" x="1040" y="632" font-family="DejaVu Sans Mono" font-size="20" fill="#a3d9a5" font-weight="normal">4b5e8996439a8baa</text>
+<text xml:space="preserve" x="1330" y="632" font-family="Gothic A1" font-size="22" fill="#a3d9a5" font-weight="bold">같음</text>
+<text xml:space="preserve" x="92" y="722" font-family="Gothic A1" font-size="20" fill="#ffbd2e" font-weight="normal">SOURCE_DATE_EPOCH=2025-12-15 처럼 날짜 문자열을 넣으면: ValueError, 종료 코드 0, 0바이트 파일</text>
+<text xml:space="preserve" x="60" y="840" font-family="Gothic A1" font-size="24" fill="#1d2330" font-weight="bold">uuid가 없으면 SOURCE_DATE_EPOCH를 줘도 매번 새 uuid가 들어가 바이트가 달라집니다</text>
+</svg>
